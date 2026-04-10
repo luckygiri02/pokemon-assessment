@@ -13,7 +13,7 @@ export default function TypeTabs({ details }) {
             key={i}
             onClick={() => setActive(i)}
             className={`px-4 py-1 text-sm ${
-              active === i ? "bg-gray-300" : "bg-gray-100"
+              active === i ? "bg-gray-300" : "bg-gray-200"
             }`}
           >
             {t.type.name}
