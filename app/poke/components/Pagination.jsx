@@ -13,7 +13,7 @@ export default function Pagination({ offset, total, limit }) {
 
       <span>Total: {total}</span>
 
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-3">
 
         <button
           onClick={() => router.push(`/poke?offset=${prevOffset}`)}
