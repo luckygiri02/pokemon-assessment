@@ -27,7 +27,6 @@ export default function PokemonTable({ list, offset = 0 }) {
             <td className="p-2 text-center border">
               {offset + index + 1}
             </td>
-
             <td className="p-2 border capitalize">
               {item.name}
             </td>
